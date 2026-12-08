@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="A coiled snake">
+<rect width="300" height="300" rx="24" fill="#ffd54a"/>
+<path d="M70 230 C20 230 20 170 80 170 L190 170 C250 170 250 110 190 110 L110 110 C70 110 70 70 120 70 L200 70" fill="none" stroke="#2f5d9e" stroke-width="30" stroke-linecap="round"/>
+<circle cx="205" cy="62" r="5" fill="#fff"/>
+<path d="M222 70 l24 -8 m-24 8 l24 10" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+</svg>

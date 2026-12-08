@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust | Two Languages I Like</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="rs-page">
+<div class="page">
+<nav><a href="index.html">Back to home</a></nav>
+<header class="banner">
+<img src="rust.svg" alt="A rust-colored gear with a bolt in the center">
+<div>
+<span class="tag">First stable release, 2015</span>
+<h1>Rust</h1>
+</div>
+</header>
+<h2>Why I like it</h2>
+<p>Rust makes the compiler a strict partner. It tracks who owns each piece of data, so whole classes of bugs, like use-after-free and data races, are rejected before the program ever runs. The result is code that is fast and that I trust.</p>
+<h2>What I use it for</h2>
+<ul>
+<li>Command-line tools that start instantly.</li>
+<li>Systems code, where control over memory matters.</li>
+<li>Performance-critical parts of larger projects.</li>
+<li>WebAssembly modules that run in the browser.</li>
+</ul>
+<h2>A small example</h2>
+<pre><code>fn main() {
+    let name = String::from("Rust");
+    let greeting = shout(&amp;name); // borrow, don't move
+    println!("{greeting} and {name} are both still usable");
+}
+
+fn shout(s: &amp;str) -&gt; String {
+    format!("{}!", s.to_uppercase())
+}</code></pre>
+<h2>The trade-off</h2>
+<p>The learning curve is real. Ownership and lifetimes take time to understand, and compile times are longer than in many languages. The error messages are detailed and usually point to the fix.</p>
+<footer><a href="index.html">Back to home</a> to read about Python.</footer>
+</div>
+</body>
+</html>

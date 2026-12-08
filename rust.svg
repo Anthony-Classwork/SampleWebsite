@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="A gear with a bolt">
+<rect width="300" height="300" rx="24" fill="#f3e1d3"/>
+<g transform="translate(150 150)" fill="#b4501f">
+<circle r="80"/>
+<g id="t"><rect x="-14" y="-108" width="28" height="36" rx="4"/></g>
+<use href="#t" transform="rotate(45)"/><use href="#t" transform="rotate(90)"/><use href="#t" transform="rotate(135)"/>
+<use href="#t" transform="rotate(180)"/><use href="#t" transform="rotate(225)"/><use href="#t" transform="rotate(270)"/><use href="#t" transform="rotate(315)"/>
+<circle r="46" fill="#f3e1d3"/>
+<circle r="22" fill="#3a1a0a"/>
+</g>
+</svg>

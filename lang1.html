@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python | Two Languages I Like</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="py-page">
+<div class="page">
+<nav><a href="index.html">Back to home</a></nav>
+<header class="banner">
+<img src="python.svg" alt="A blue snake coiled on a yellow square">
+<div>
+<span class="tag">Created by Guido van Rossum, 1991</span>
+<h1>Python</h1>
+</div>
+</header>
+<h2>Why I like it</h2>
+<p>Python reads almost like plain English. Indentation shows structure, so the code you write looks the same as the code you read a month later. I can turn an idea into a working script before I lose the thought.</p>
+<h2>What I use it for</h2>
+<ul>
+<li>Automating small jobs, like renaming files or cleaning up a spreadsheet.</li>
+<li>Analyzing data with libraries such as pandas.</li>
+<li>Building web back ends and testing ideas quickly.</li>
+<li>Machine learning, where most major tools have a Python interface.</li>
+</ul>
+<h2>A small example</h2>
+<pre><code>words = ["tea", "code", "tea", "bug", "code", "tea"]
+counts = {}
+for word in words:
+    counts[word] = counts.get(word, 0) + 1
+print(counts)  # {'tea': 3, 'code': 2, 'bug': 1}</code></pre>
+<h2>The trade-off</h2>
+<p>Python runs slower than compiled languages, and type mistakes can show up only when the code runs. Optional type hints and tools such as mypy help catch many of them earlier.</p>
+<footer><a href="index.html">Back to home</a> to read about Rust.</footer>
+</div>
+</body>
+</html>
